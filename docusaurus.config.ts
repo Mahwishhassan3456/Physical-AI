@@ -15,15 +15,15 @@ const config: Config = {
   },
 
   // Set the production url of your site here
-  url: 'https://dell.github.io',
+  url: 'https://mahwishhassan3456.github.io',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/Physical-AI-Book/',
+  baseUrl: '/Physical-AI/',
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
-  organizationName: 'dell', // Usually your GitHub org/user name.
-  projectName: 'Physical-AI-Book', // Usually your repo name.
+  organizationName: 'Mahwishhassan3456', // Usually your GitHub org/user name.
+  projectName: 'Physical-AI', // Usually your repo name.
 
   onBrokenLinks: 'throw',
 
